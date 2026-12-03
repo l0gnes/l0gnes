@@ -20,7 +20,7 @@
 
 <p align="center">
   <div style="max-width:32rem">
-    last 7 days: <strong>Markdown</strong> <code>5 hrs 36 mins</code>,  <strong>PHP</strong> <code>1 hr 38 mins</code>,  <strong>Svelte</strong> <code>42 mins</code>,  <strong>CSS</strong> <code>39 mins</code>,  <strong>YAML</strong> <code>25 mins</code>,  <strong>Git Config</strong> <code>24 mins</code>,  <strong>Other</strong> <code>23 mins</code> and <strong>TypeScript</strong> <code>20 mins</code>
+    last 7 days: <strong>Markdown</strong> <code>5 hrs 8 mins</code>,  <strong>PHP</strong> <code>2 hrs 5 mins</code>,  <strong>CSS</strong> <code>1 hr</code>,  <strong>Python</strong> <code>44 mins</code>,  <strong>Svelte</strong> <code>36 mins</code>,  <strong>YAML</strong> <code>33 mins</code>,  <strong>Other</strong> <code>32 mins</code> and <strong>Git Config</strong> <code>31 mins</code>
   </div>
 </p>
 
