@@ -20,7 +20,7 @@
 
 <p align="center">
   <div style="max-width:32rem">
-    last 7 days: <strong>Markdown</strong> <code>1 hr 20 mins</code>,  <strong>CSS</strong> <code>39 mins</code>,  <strong>Svelte</strong> <code>36 mins</code>,  <strong>PHP</strong> <code>35 mins</code> and <strong>Other</strong> <code>21 mins</code>
+    last 7 days: No recent coding activity :(
   </div>
 </p>
 
