@@ -20,7 +20,7 @@
 
 <p align="center">
   <div style="max-width:32rem">
-    last 7 days: <strong>Other</strong> <code>9 hrs 6 mins</code>
+    last 7 days: <strong>Other</strong> <code>5 hrs 39 mins</code> and <strong>TypeScript</strong> <code>39 mins</code>
   </div>
 </p>
 
