@@ -20,7 +20,7 @@
 
 <p align="center">
   <div style="max-width:32rem">
-    last 7 days: <strong>Other</strong> <code>4 hrs 20 mins</code>,  <strong>Svelte</strong> <code>2 hrs 38 mins</code>,  <strong>TypeScript</strong> <code>55 mins</code>,  <strong>Bash</strong> <code>38 mins</code>,  <strong>Rust</strong> <code>21 mins</code> and <strong>CSS</strong> <code>21 mins</code>
+    last 7 days: <strong>Svelte</strong> <code>1 hr</code>,  <strong>Bash</strong> <code>38 mins</code>,  <strong>TypeScript</strong> <code>26 mins</code>,  <strong>Rust</strong> <code>21 mins</code> and <strong>CSS</strong> <code>21 mins</code>
   </div>
 </p>
 
