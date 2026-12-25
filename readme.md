@@ -20,7 +20,7 @@
 
 <p align="center">
   <div style="max-width:32rem">
-    last 7 days: <strong>Java</strong> <code>50 mins</code>,  <strong>JSON</strong> <code>23 mins</code> and <strong>Rust</strong> <code>21 mins</code>
+    last 7 days: <strong>Java</strong> <code>51 mins</code> and <strong>JSON</strong> <code>22 mins</code>
   </div>
 </p>
 
